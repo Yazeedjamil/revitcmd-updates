@@ -1,28 +1,28 @@
 {
-    "version":  "0.25.0-test",
-    "min_version":  "0.25.0-test",
-    "host_version":  "0.25.0-test",
+    "version":  "0.26.0-test",
+    "min_version":  "0.26.0-test",
+    "host_version":  "0.26.0-test",
     "logic":  {
                   "2023":  {
-                               "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/logic-2023-0.25.0-test.zip",
-                               "sha256":  "110061eb9eacb0ad1f408dcfcce95f0c264c2737d38a8678c0c984a74a47ecdd"
+                               "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/logic-2023-0.26.0-test.zip",
+                               "sha256":  "ceaef8fcfcf52fb29f40967dc443db703ce1258ffc0d3637b10179232bf096c0"
                            },
                   "2024":  {
-                               "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/logic-2024-0.25.0-test.zip",
-                               "sha256":  "d6d2a95013631f6cfcd4a7a6f8f9bc2b1c1a81a7a38394484d274e2d87218d2a"
+                               "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/logic-2024-0.26.0-test.zip",
+                               "sha256":  "801187364c97ecd5aa4a25d6e1ee22dea628def212628dad698ef98c74131e83"
                            },
                   "2025":  {
-                               "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/logic-2025-0.25.0-test.zip",
-                               "sha256":  "5613b129546db8f3cf79b73912a4abb2d52e180e8b4f568f883d47cf1bab8af7"
+                               "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/logic-2025-0.26.0-test.zip",
+                               "sha256":  "9e3508c3a159665b32861557380b03616494507e96b06674ae1849193431380e"
                            },
                   "2026":  {
-                               "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/logic-2026-0.25.0-test.zip",
-                               "sha256":  "4767f4f5be97a0c4dacb8372b56eff4d51f047428de62719472e34d53818e3a3"
+                               "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/logic-2026-0.26.0-test.zip",
+                               "sha256":  "1a536294547b99d2d5b9164535fe0ecf66d332e18b0dc01784ba3fe4231c53fd"
                            }
               },
     "installer":  {
-                      "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/QuickTools-Setup-0.25.0-test.exe",
-                      "sha256":  "75c33f1bca88c4240e9bbd25271e8ddf2fcd7e8b08e6b0c136e032256fcff3f6"
+                      "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/QuickTools-Setup-0.26.0-test.exe",
+                      "sha256":  "50e011cf2bcb114c562b806161c82c1bcde76b725649b1b28f8d88a8e8759903"
                   },
     "paid_mode":  false,
     "notice":  "",
@@ -30,185 +30,185 @@
     "modules":  {
                     "spacechecker":  {
                                          "2023":  {
-                                                      "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-spacechecker-2023-0.25.0-test.zip",
-                                                      "sha256":  "5cb742ccfc25f798916a8b428ad5b3f41e30ee5234d88cafa0890973a1d75cf2",
-                                                      "version":  "0.25.0-test"
+                                                      "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-spacechecker-2023-0.26.0-test.zip",
+                                                      "sha256":  "f317a05bd2157efcf6fa577860c8603779067834bcb55dc3d5deae6161fd4e7f",
+                                                      "version":  "0.26.0-test"
                                                   }
                                      },
                     "parametermapper":  {
                                             "2023":  {
-                                                         "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-parametermapper-2023-0.25.0-test.zip",
-                                                         "sha256":  "da75e3a658c6fa0d944bc98d8ccac79b882ceb2c4ddcfda97849966e3e2b1716",
-                                                         "version":  "0.25.0-test"
+                                                         "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-parametermapper-2023-0.26.0-test.zip",
+                                                         "sha256":  "582e5414db6dd65a17ce5c9d73b0f2357e9184d657982e01db75d5c648a92d96",
+                                                         "version":  "0.26.0-test"
                                                      },
                                             "2024":  {
-                                                         "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-parametermapper-2024-0.25.0-test.zip",
-                                                         "sha256":  "f0b471a8e12e531d35bbb7fa7b9531188392e8977d91a15155ecba8ec688b20c",
-                                                         "version":  "0.25.0-test"
+                                                         "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-parametermapper-2024-0.26.0-test.zip",
+                                                         "sha256":  "8c3e14b5bdd332f11002a8c35c60b6ac16391c5a6ffb032601bad0425751e6fa",
+                                                         "version":  "0.26.0-test"
                                                      },
                                             "2025":  {
-                                                         "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-parametermapper-2025-0.25.0-test.zip",
-                                                         "sha256":  "349057199cbeabf1cd970578a08d4a0b83f650d33bb4edc0dd3c0d384289352b",
-                                                         "version":  "0.25.0-test"
+                                                         "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-parametermapper-2025-0.26.0-test.zip",
+                                                         "sha256":  "a04ad65a4f68eb334f2d116693699b6b7ba4f773d6db97cf7256d8654b58915e",
+                                                         "version":  "0.26.0-test"
                                                      },
                                             "2026":  {
-                                                         "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-parametermapper-2026-0.25.0-test.zip",
-                                                         "sha256":  "97bf66e7c2f24726a9c9a5a7fd26311515cf4000a8f5c5260e72da939686dab5",
-                                                         "version":  "0.25.0-test"
+                                                         "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-parametermapper-2026-0.26.0-test.zip",
+                                                         "sha256":  "1ac4eaaecaf4078095c9ee56d2556ba1ca893eae5f8768fbb51e8fd6de09726b",
+                                                         "version":  "0.26.0-test"
                                                      }
                                         },
                     "classifier":  {
                                        "2023":  {
-                                                    "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-classifier-2023-0.25.0-test.zip",
-                                                    "sha256":  "610ac6f40518a5319345ad0a0b2dbab1d74207dcb60a59beb43f4b889d848494",
-                                                    "version":  "0.25.0-test"
+                                                    "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-classifier-2023-0.26.0-test.zip",
+                                                    "sha256":  "a1396be6cebb95380101b1e25b3092172f0548a9ba05d457d41322c64bdcd427",
+                                                    "version":  "0.26.0-test"
                                                 },
                                        "2024":  {
-                                                    "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-classifier-2024-0.25.0-test.zip",
-                                                    "sha256":  "5351dca50963fbbc0c22c0412ecd0d1481dc2c28ac9dbe44b814255b4a3f6242",
-                                                    "version":  "0.25.0-test"
+                                                    "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-classifier-2024-0.26.0-test.zip",
+                                                    "sha256":  "1e37ca01f8637bb438fa968d31f144ec6ae4b5ffa180893ad4baf887a48e673b",
+                                                    "version":  "0.26.0-test"
                                                 },
                                        "2025":  {
-                                                    "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-classifier-2025-0.25.0-test.zip",
-                                                    "sha256":  "344dbcae7e48e76b9518d641fb24cbd987ae3494c61648391cdb596bd8bbda12",
-                                                    "version":  "0.25.0-test"
+                                                    "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-classifier-2025-0.26.0-test.zip",
+                                                    "sha256":  "b5fc2d9e621ce14b87f726743fc4bba45e9dd326febb58421089596897ae4ecd",
+                                                    "version":  "0.26.0-test"
                                                 },
                                        "2026":  {
-                                                    "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-classifier-2026-0.25.0-test.zip",
-                                                    "sha256":  "51a2ac8d07b05b6eae192c22cccb1884c7007c8563229dc55c0435025b73fc63",
-                                                    "version":  "0.25.0-test"
+                                                    "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-classifier-2026-0.26.0-test.zip",
+                                                    "sha256":  "00f09655bfbd8c21623bd479571d7f23b5d6da75c776185e5e31e1de0b93f226",
+                                                    "version":  "0.26.0-test"
                                                 }
                                    },
                     "paramfiller":  {
                                         "2023":  {
-                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-paramfiller-2023-0.25.0-test.zip",
-                                                     "sha256":  "098a622fb05c3e9862fcd22ebf61f79f6ee503a7acd24bc50124dcba758cba6d",
-                                                     "version":  "0.25.0-test"
+                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-paramfiller-2023-0.26.0-test.zip",
+                                                     "sha256":  "15a2157920c5cfa6a6c5cac52bb23bb7d7e49f369c7b929183b7eabd044661c1",
+                                                     "version":  "0.26.0-test"
                                                  },
                                         "2024":  {
-                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-paramfiller-2024-0.25.0-test.zip",
-                                                     "sha256":  "f15fd9cbb8b143df5ac8116fbfc4062f54c97ada991c9ef606982050be89a77f",
-                                                     "version":  "0.25.0-test"
+                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-paramfiller-2024-0.26.0-test.zip",
+                                                     "sha256":  "d1456f31e3f39b60841dbcc2a0202f94ddf26a6c6a590a794379678d9cc4b6a4",
+                                                     "version":  "0.26.0-test"
                                                  },
                                         "2025":  {
-                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-paramfiller-2025-0.25.0-test.zip",
-                                                     "sha256":  "cf403672ccb92f0965d08d1fd98907eca97428d2f4518772084fb7e010a03759",
-                                                     "version":  "0.25.0-test"
+                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-paramfiller-2025-0.26.0-test.zip",
+                                                     "sha256":  "61f8fea97142faf09f2a2dff8171ad5e20ed0088b17f930a2f58a28f1b2098fd",
+                                                     "version":  "0.26.0-test"
                                                  },
                                         "2026":  {
-                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-paramfiller-2026-0.25.0-test.zip",
-                                                     "sha256":  "76a11adf5d4b1a2804a7274105633c6843956185a1e01649f898b910332e5a51",
-                                                     "version":  "0.25.0-test"
+                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-paramfiller-2026-0.26.0-test.zip",
+                                                     "sha256":  "a3dd879213a758ad10cdc8b0c2a0b698a1a8efd4d7eefa92b35abf1c3c3517f6",
+                                                     "version":  "0.26.0-test"
                                                  }
                                     },
                     "groupreconnect":  {
                                            "2023":  {
-                                                        "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-groupreconnect-2023-0.25.0-test.zip",
-                                                        "sha256":  "6713c36ae2a40f85d85c62eb02e67b7c397f080d7e5114641f9c9f72f6188c87",
-                                                        "version":  "0.25.0-test"
+                                                        "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-groupreconnect-2023-0.26.0-test.zip",
+                                                        "sha256":  "22778e1f3f117edd085f385d00569a7c4c2ce7e519c8eda61536e874a8cd1e27",
+                                                        "version":  "0.26.0-test"
                                                     },
                                            "2024":  {
-                                                        "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-groupreconnect-2024-0.25.0-test.zip",
-                                                        "sha256":  "18eadcc0e5ea0ef460576580615feddd3618fa2ab635ef690d958309d4494366",
-                                                        "version":  "0.25.0-test"
+                                                        "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-groupreconnect-2024-0.26.0-test.zip",
+                                                        "sha256":  "c7811720d5fed3878ec1dab2bf9b85cc99966883c53210d7109be73f9fbe2460",
+                                                        "version":  "0.26.0-test"
                                                     },
                                            "2025":  {
-                                                        "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-groupreconnect-2025-0.25.0-test.zip",
-                                                        "sha256":  "ca2c7cbc731f9b579a8279df10de7ba0443518ac50153be2bdb04aee74167054",
-                                                        "version":  "0.25.0-test"
+                                                        "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-groupreconnect-2025-0.26.0-test.zip",
+                                                        "sha256":  "178d9119a536bcbad4d9871893cdf8ef415fd85900f00da833a157420e3a6c95",
+                                                        "version":  "0.26.0-test"
                                                     },
                                            "2026":  {
-                                                        "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-groupreconnect-2026-0.25.0-test.zip",
-                                                        "sha256":  "c8dedd641851349db69a573123acff148acd81f5a847777293b834d9a6337464",
-                                                        "version":  "0.25.0-test"
+                                                        "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-groupreconnect-2026-0.26.0-test.zip",
+                                                        "sha256":  "7da1872ed000335c200ef4e414dc706177feb58359901f92ea874eddac62021e",
+                                                        "version":  "0.26.0-test"
                                                     }
                                        },
                     "floorsync":  {
                                       "2023":  {
-                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-floorsync-2023-0.25.0-test.zip",
-                                                   "sha256":  "187e59d8aff42c70a0cf07c52a4810b29506d0ff56992fefa22757e955212724",
-                                                   "version":  "0.25.0-test"
+                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-floorsync-2023-0.26.0-test.zip",
+                                                   "sha256":  "f59f424c2e14ad599b5ff9e4a25d010fb58c4fbf93b9c26187d507a167886294",
+                                                   "version":  "0.26.0-test"
                                                },
                                       "2024":  {
-                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-floorsync-2024-0.25.0-test.zip",
-                                                   "sha256":  "7a92a63484b81700e09dda4af1a01aecd6cefd353342f4635db6a3e5227fb3f1",
-                                                   "version":  "0.25.0-test"
+                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-floorsync-2024-0.26.0-test.zip",
+                                                   "sha256":  "4048fbd810ceda0c3ee55fd86f6e7142f82ca276f48cb7734e9cee8af5999873",
+                                                   "version":  "0.26.0-test"
                                                },
                                       "2025":  {
-                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-floorsync-2025-0.25.0-test.zip",
-                                                   "sha256":  "8c6f0ede347b22f36f20e1385abae36aee4f5c9070337a8e7217172aefc32a48",
-                                                   "version":  "0.25.0-test"
+                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-floorsync-2025-0.26.0-test.zip",
+                                                   "sha256":  "c42dfa6d7742c0e148c1af1e6b646351e67cdf02d58d639264f9c5947a009115",
+                                                   "version":  "0.26.0-test"
                                                },
                                       "2026":  {
-                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-floorsync-2026-0.25.0-test.zip",
-                                                   "sha256":  "d454b20190579e2e09c2873cecb4fe66384528d2ea9181d228a656c56c0cdcbb",
-                                                   "version":  "0.25.0-test"
+                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-floorsync-2026-0.26.0-test.zip",
+                                                   "sha256":  "50f283287576d70a366184a1882417ac386ec2507d31e4db6ad5cad44c891bb3",
+                                                   "version":  "0.26.0-test"
                                                }
                                   },
                     "accissues":  {
                                       "2023":  {
-                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-accissues-2023-0.25.0-test.zip",
-                                                   "sha256":  "50e0c971ea133fed1ab4c6faaf3ef5dc690ab77b7e2090912edc101d8cdd12ae",
-                                                   "version":  "0.25.0-test"
+                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-accissues-2023-0.26.0-test.zip",
+                                                   "sha256":  "6033fa257ce893bdaa5d9df2f8ace0f08cfbd3f53490f40f13939d22966d907d",
+                                                   "version":  "0.26.0-test"
                                                },
                                       "2024":  {
-                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-accissues-2024-0.25.0-test.zip",
-                                                   "sha256":  "b2519a359b4ca92241fa173b039b50cc38e03e71b207640dc4df11420fc1fea6",
-                                                   "version":  "0.25.0-test"
+                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-accissues-2024-0.26.0-test.zip",
+                                                   "sha256":  "0ff10ccc4c48e66a18078e9f78608f38b1b52003696d484e6e690c88542fafdd",
+                                                   "version":  "0.26.0-test"
                                                },
                                       "2025":  {
-                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-accissues-2025-0.25.0-test.zip",
-                                                   "sha256":  "f720fef46c4127db46694e5c862ad974986b5b1a034158117265f2dc7ff8b242",
-                                                   "version":  "0.25.0-test"
+                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-accissues-2025-0.26.0-test.zip",
+                                                   "sha256":  "f9058aa3ef9baadbf8f8f185edefec6aa465bb49e884ee9db11ed4b5ae8a2952",
+                                                   "version":  "0.26.0-test"
                                                },
                                       "2026":  {
-                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-accissues-2026-0.25.0-test.zip",
-                                                   "sha256":  "53f86de43431a4e37e6d68c5637201a392b1d02b8a43a61afe678f7e9ce49cd2",
-                                                   "version":  "0.25.0-test"
+                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-accissues-2026-0.26.0-test.zip",
+                                                   "sha256":  "2597e0b51c94a0a8e88b51e4b48c93ae51345bdb2a5447f781a28abf62034cde",
+                                                   "version":  "0.26.0-test"
                                                }
                                   },
                     "tagannotate":  {
                                         "2023":  {
-                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-tagannotate-2023-0.25.0-test.zip",
-                                                     "sha256":  "20e6905a2b677ecd4159825ba8e12034b053e08ba2f316df6ca2c3bf41847eb1",
-                                                     "version":  "0.25.0-test"
+                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-tagannotate-2023-0.26.0-test.zip",
+                                                     "sha256":  "2065a5253b4c5e1e5ae4dfbf0270501b06a736c88dcb4572f8f3c8adebe058ff",
+                                                     "version":  "0.26.0-test"
                                                  },
                                         "2024":  {
-                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-tagannotate-2024-0.25.0-test.zip",
-                                                     "sha256":  "bc9e10a2b8fb6b7fd12a3662442e0e74a87eede4c34370a5ff5c91d9c983c96e",
-                                                     "version":  "0.25.0-test"
+                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-tagannotate-2024-0.26.0-test.zip",
+                                                     "sha256":  "8bc6ab2e4bb2097cdd8186a96dcfbc3258c367c8cfea2f8b3982f9075bd10e2d",
+                                                     "version":  "0.26.0-test"
                                                  },
                                         "2025":  {
-                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-tagannotate-2025-0.25.0-test.zip",
-                                                     "sha256":  "dd22a63da53d6b566f5600b4354bcb73a949e7176f4ebb7fa93a715e624bc190",
-                                                     "version":  "0.25.0-test"
+                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-tagannotate-2025-0.26.0-test.zip",
+                                                     "sha256":  "373a11b062d6e968c46142d245b90eb449dd6ec3458368193f6ed70a22474afd",
+                                                     "version":  "0.26.0-test"
                                                  },
                                         "2026":  {
-                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-tagannotate-2026-0.25.0-test.zip",
-                                                     "sha256":  "4714a95e2b647f63cd51bc63be56f76aee01222fc147fb33468e5fbe024f5bc6",
-                                                     "version":  "0.25.0-test"
+                                                     "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-tagannotate-2026-0.26.0-test.zip",
+                                                     "sha256":  "748eea20371f8ef1ad159eff755fb63b9321d838037bec707266a72855f7d851",
+                                                     "version":  "0.26.0-test"
                                                  }
                                     },
                     "levelsync":  {
                                       "2023":  {
-                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-levelsync-2023-0.25.0-test.zip",
-                                                   "sha256":  "51c973bbc8e6a0d47484a4853968b6a9d08861550fadbdaff54c21d85c2a402b",
-                                                   "version":  "0.25.0-test"
+                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-levelsync-2023-0.26.0-test.zip",
+                                                   "sha256":  "2592e9574d51232ae5d876ff6ffbd2b5b3831cc42476d365f6f43d1cafae4916",
+                                                   "version":  "0.26.0-test"
                                                },
                                       "2024":  {
-                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-levelsync-2024-0.25.0-test.zip",
-                                                   "sha256":  "a77a62f6199a7db87f323bc7ec00701c23857082ee3543de952d7fa5c649e3ed",
-                                                   "version":  "0.25.0-test"
+                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-levelsync-2024-0.26.0-test.zip",
+                                                   "sha256":  "0fa3398166413cf47a01f2ed2533a007d32c7aeb176594fd64a0aec94744f2cc",
+                                                   "version":  "0.26.0-test"
                                                },
                                       "2025":  {
-                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-levelsync-2025-0.25.0-test.zip",
-                                                   "sha256":  "c73403b056f599679b5034e9aac1d531d504a51af04a887a12e8895bff30ecca",
-                                                   "version":  "0.25.0-test"
+                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-levelsync-2025-0.26.0-test.zip",
+                                                   "sha256":  "480e65dc20dddce1b6c3b4095f65e7f0bcf36ff0ca22cc18e69f97e5bd498519",
+                                                   "version":  "0.26.0-test"
                                                },
                                       "2026":  {
-                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.25.0-test/module-levelsync-2026-0.25.0-test.zip",
-                                                   "sha256":  "9286714f559e4099badb3fb656b9ac86c67126d1568136c14f2d7c4479d42ffb",
-                                                   "version":  "0.25.0-test"
+                                                   "url":  "https://github.com/Yazeedjamil/revitcmd-updates/releases/download/v0.26.0-test/module-levelsync-2026-0.26.0-test.zip",
+                                                   "sha256":  "71749d5c5af0e9c2affbb4787a1dafd28072810117ec11190214aedd26c3948a",
+                                                   "version":  "0.26.0-test"
                                                }
                                   }
                 }
